@@ -23,8 +23,8 @@ parts:
   pypy3:
     plugin: dump
     source:
-      - on amd64: https://downloads.python.org/pypy/pypy3.11-v$SNAPCRAFT_PROJECT_VERSION-linux64.tar.gz
-      - on arm64: https://downloads.python.org/pypy/pypy3.11-v$SNAPCRAFT_PROJECT_VERSION-aarch64.tar.gz
+      - on amd64: https://downloads.python.org/pypy/pypy3.12-v$SNAPCRAFT_PROJECT_VERSION-linux64.tar.gz
+      - on arm64: https://downloads.python.org/pypy/pypy3.12-v$SNAPCRAFT_PROJECT_VERSION-aarch64.tar.gz
     override-build: |
       bin/pypy3 -m compileall -qx '/tests?[_/]' .
       snapcraftctl build
